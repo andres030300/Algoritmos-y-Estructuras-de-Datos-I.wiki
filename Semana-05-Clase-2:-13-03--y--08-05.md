@@ -65,3 +65,7 @@ Nodo guarda información y la referencia hacia el siguiente nodo
 
 - Behavioral Pattern (Observer)
 
+
+**Patrones de arquitectura**
+- MVC (model, view, controller)
+
