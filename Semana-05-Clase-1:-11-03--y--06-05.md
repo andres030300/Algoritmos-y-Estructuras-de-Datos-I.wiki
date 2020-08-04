@@ -157,9 +157,9 @@ Se hizo un kahoot de prueba para probar la conectividad y viabilidad de este tip
 
 **Diagramas de clase**
 
-     -UML
-     -Tipos de relaciones (Asociación, Composición)
-     -OO Design (Modelado conceptual, Fase de análisis y fase de diseño)
+-UML
+-Tipos de relaciones (Asociación, Composición)
+-OO Design (Modelado conceptual, Fase de análisis y fase de diseño)
 
 
 
