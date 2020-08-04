@@ -1,6 +1,7 @@
 #### Actividades:
 
 -Se realizó un kahoot con los visto la clase pasada, duró de 5 a 10 minutos.
+-Se realizó la primera actividad de portafolio, que se realizó al final de la clase. Duró aproximadamente 30 minutos.
 
 
 #### TEMAS:
