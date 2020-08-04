@@ -2,7 +2,7 @@
 
 -Se realizó una pequeña actividad donde se habló un poco de la situación con la pandemia y la adaptación del modelo virtual de los cursos. Duró unos 15 minutos.
 
-##### Temas
+#### Temas
 
 **Árboles**
 
