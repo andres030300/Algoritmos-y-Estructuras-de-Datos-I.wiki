@@ -8,7 +8,7 @@
 
 **Lista Enlazada**
 
--Concepto
+- Concepto
 - Método Delete
 - Método Display List
 - Método Find
@@ -17,14 +17,14 @@
 
 **Lista "Double Ended"** (puntero al principio y final de la lista)
 
--Concepto (puntero al principio y final de la lista)
+- Concepto (puntero al principio y final de la lista)
 - Método de insertar al principio
 - Método de insertar al final
 
 
 **Lista Doblemente Enlazada**
 
--Concepto (cada nodo tiene 2 referencias y se puede recorrer en ambas direcciones)
+- Concepto (cada nodo tiene 2 referencias y se puede recorrer en ambas direcciones)
 - Método insertar al inicio
 - Método insertar en una posición arbitraria
 - Método de eliminar en una posición arbitraria
@@ -32,6 +32,6 @@
 
 **Lista Circular**
 
--Concepto (cada nodo tiene un sucesor y predecesor único)
+- Concepto (cada nodo tiene un sucesor y predecesor único)
 - Método Eliminar
 - Método Insertar
