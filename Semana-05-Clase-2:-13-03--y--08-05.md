@@ -59,9 +59,9 @@ Nodo guarda información y la referencia hacia el siguiente nodo
 
 **Patrones de diseño**
 
--Creational Pattern (Singleton, Abstract, Factory)
+- Creational Pattern (Singleton, Abstract, Factory)
 
--Structural Pattern (Facade, Adapter)
+- Structural Pattern (Facade, Adapter)
 
--Behavioral Pattern (Observer)
+- Behavioral Pattern (Observer)
 
