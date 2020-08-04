@@ -146,12 +146,12 @@ https://www.jpattonassociates.com/wp-content/uploads/2015/01/how_you_slice_it.pd
 -Se dejó claro que a partir de esta clase, no será necesario apuntar la materia y hacer un resumen para el portafolio ya que las presentaciones van a estar disponibles. Para el portafolio, basta con poner los temas vistos en clases y explicar las actividades que se hayan hecho.
 
 
-#####Actividades:
+##### Actividades:
 
 Se hizo un kahoot de prueba para probar la conectividad y viabilidad de este tipo de actividades. Kahoot fue de materia ya vista.
 
 
-#####TEMAS:
+##### TEMAS:
 
 **Diagramas de clase y Patrones de diseño**
 
