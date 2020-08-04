@@ -1,3 +1,5 @@
+`**CLASE 11/03**`
+
 TAREA MORAL
 
 Patrones de Arquitectura
@@ -133,5 +135,5 @@ https://www.jpattonassociates.com/wp-content/uploads/2015/01/how_you_slice_it.pd
 
 
 
-
+`**CLASE 06/05**`
 
