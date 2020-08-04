@@ -157,7 +157,7 @@ Se hizo un kahoot de prueba para probar la conectividad y viabilidad de este tip
 
 **Diagramas de clase**
 
-     -UML
+-UML
 
 -Tipos de relaciones (Asociación, Composición)
 
